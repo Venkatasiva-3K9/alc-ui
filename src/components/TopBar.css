@@ -1,0 +1,177 @@
+.top-bar {
+  position: relative;
+  min-height: 82px;
+  overflow: hidden;
+  border: 1px solid #e5c72d;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #fffef4 0%, #fff9cf 18%, #fffef8 50%, #fff9cf 82%, #fffef4 100%);
+  box-shadow: 0 2px 8px rgba(111, 86, 0, .07);
+}
+
+.top-bar::before,
+.top-bar::after {
+  content: '';
+  position: absolute;
+  top: -55px;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #fffbc8 0 14%, #ffe04a 42%, #efbd19 100%);
+  opacity: .10;
+}
+.top-bar::before { left: -74px; }
+.top-bar::after { right: -74px; }
+
+.top-bar-content {
+  position: relative;
+  z-index: 2;
+  min-height: 82px;
+  display: grid;
+  grid-template-columns: minmax(66px, 1fr) 92px minmax(320px, 1.9fr) 100px minmax(66px, 1fr);
+  align-items: center;
+  column-gap: 8px;
+  padding: 5px 12px;
+}
+
+.anjaneya-frame {
+  width: 82px;
+  height: 70px;
+  justify-self: end;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: translateX(7px);
+}
+
+.anjaneya-image {
+  width: 78px;
+  height: 78px;
+  object-fit: cover;
+  object-position: center 47%;
+  mix-blend-mode: multiply;
+  filter: saturate(1.08) contrast(1.05);
+}
+
+.business-copy {
+  min-width: 0;
+  text-align: center;
+  color: #3b2116;
+  padding: 0 8px;
+}
+
+.company-name {
+  color: #0a642c;
+  font-family: "Noto Sans Telugu", "Nirmala UI", "Gautami", Arial, sans-serif;
+  font-size: clamp(17px, 1.75vw, 24px);
+  line-height: 1.2;
+  font-weight: 900;
+  letter-spacing: .1px;
+  white-space: nowrap;
+}
+
+.company-line {
+  margin-top: 5px;
+  color: #38271c;
+  font-family: "Noto Sans Telugu", "Nirmala UI", "Gautami", Arial, sans-serif;
+  font-size: clamp(12px, 1.1vw, 16px);
+  line-height: 1.2;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.alc-brand {
+  position: relative;
+  justify-self: start;
+  width: 96px;
+  height: 60px;
+  transform: translateX(-7px);
+}
+
+.alc-brand-ring {
+  position: absolute;
+  inset: 4px 0 2px;
+  border: 3px solid #e9bf18;
+  border-right-color: transparent;
+  border-radius: 50%;
+  transform: rotate(-7deg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255,255,255,.42);
+}
+
+.alc-brand-text {
+  color: #075d29;
+  font: 900 29px/.82 Arial, sans-serif;
+  letter-spacing: -2px;
+}
+
+.alc-brand-sub {
+  margin-top: 3px;
+  color: #315d32;
+  font: 800 6px/1 Arial, sans-serif;
+  letter-spacing: .8px;
+}
+
+.alc-brand-dot {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  right: 0;
+  top: 1px;
+  border-radius: 50%;
+  background: #f5cc20;
+  box-shadow: inset -2px -2px 0 rgba(183,133,0,.18);
+}
+
+.lemon-art {
+  position: relative;
+  width: 72px;
+  height: 62px;
+  align-self: center;
+  opacity: .96;
+}
+.lemon-art-left { justify-self: end; }
+.lemon-art-right { justify-self: start; transform: scaleX(-1); }
+.lemon {
+  position: absolute;
+  display: block;
+  border-radius: 48% 52% 52% 48%;
+  background: radial-gradient(circle at 32% 27%, #fff9a7 0 9%, #ffe84c 31%, #f5c51b 75%, #dfa914 100%);
+  box-shadow: inset -3px -4px 0 rgba(175,123,0,.12), 0 3px 4px rgba(111,86,0,.1);
+}
+.lemon-main { width: 39px; height: 30px; left: 8px; bottom: 11px; transform: rotate(-22deg); }
+.lemon-small { width: 28px; height: 22px; right: 5px; bottom: 3px; transform: rotate(20deg); }
+.lemon-leaf {
+  position: absolute;
+  left: 30px;
+  top: 4px;
+  width: 25px;
+  height: 11px;
+  border-radius: 100% 0 100% 0;
+  background: #5d9b3c;
+  transform: rotate(-18deg);
+}
+
+@media (max-width: 760px) {
+  .top-bar { min-height: 74px; }
+  .top-bar-content {
+    min-height: 74px;
+    grid-template-columns: 38px 56px minmax(0, 1fr) 66px 38px;
+    column-gap: 2px;
+    padding: 4px 5px;
+  }
+  .anjaneya-frame { width: 55px; height: 58px; transform: translateX(4px); }
+  .anjaneya-image { width: 56px; height: 60px; }
+  .alc-brand { width: 64px; height: 48px; transform: translateX(-4px); }
+  .alc-brand-text { font-size: 22px; }
+  .alc-brand-sub { font-size: 4.5px; }
+  .lemon-art { width: 38px; height: 44px; }
+  .lemon-main { width: 25px; height: 19px; }
+  .lemon-small { width: 18px; height: 14px; }
+  .lemon-leaf { left: 16px; width: 16px; height: 7px; }
+  .company-name { font-size: 12px; white-space: normal; }
+  .company-line { font-size: 8px; margin-top: 3px; white-space: normal; }
+}
